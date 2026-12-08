@@ -51,15 +51,17 @@ li { margin-bottom: .35em; }
 
 /* Header */
 .site-header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.97); border-bottom: 1px solid var(--line); }
-.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; max-width: 1320px; }
+.brand { flex-shrink: 0; }
 .brand img { width: 200px; }
+@media (max-width: 1440px) { .brand img { width: 170px; } }
 .nav { display: flex; gap: 2px; align-items: center; flex-wrap: nowrap; }
-.nav a { text-decoration: none; color: var(--navy); font-weight: 600; font-size: .9rem; padding: 8px 9px; border-radius: 6px; white-space: nowrap; }
+.nav a { text-decoration: none; color: var(--navy); font-weight: 600; font-size: .84rem; padding: 8px 7px; border-radius: 6px; white-space: nowrap; }
 .nav a:hover, .nav a[aria-current="page"] { background: var(--mist); color: var(--navy); }
 .nav a[aria-current="page"] { box-shadow: inset 0 -3px 0 var(--teal); }
 .nav .btn { margin-left: 6px; }
 .nav-toggle { display: none; background: none; border: 1px solid var(--line); border-radius: 6px; padding: 8px 12px; font: inherit; font-weight: 600; color: var(--navy); }
-@media (max-width: 1140px) {
+@media (max-width: 1260px) {
   .nav-toggle { display: block; }
   .nav { display: none; position: absolute; top: 72px; left: 0; right: 0; background: #fff; border-bottom: 1px solid var(--line);
          flex-direction: column; align-items: stretch; padding: 8px 16px 16px; }
@@ -351,3 +353,26 @@ textarea { min-height: 120px; }
 .fan-card:last-child { transform: translateX(-50%) rotate(0deg) translateY(-6px); width: 240px; height: 290px; }
 @media (max-width: 860px) { .fan-card:last-child { width: 200px; height: 250px; } }
 .letter-ex mark { background: linear-gradient(transparent 62%, rgba(0,225,216,.28) 62%, rgba(0,225,216,.28) 92%, transparent 92%); }
+
+/* Home banner: Bloom description + 8 Essentials card (7 Dec 2026) */
+.hero-split { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, .8fr); gap: 48px; align-items: center; }
+@media (max-width: 900px) { .hero-split { grid-template-columns: 1fr; gap: 32px; } }
+.bloom-tag { display: inline-block; font-stretch: 75%; text-transform: uppercase; letter-spacing: .1em; font-size: .8rem; font-weight: 700;
+  color: var(--navy); background: var(--teal); padding: 5px 12px; border-radius: 999px; margin-bottom: 16px; }
+.essentials-card { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.18); border-top: 4px solid var(--orange); border-radius: 12px; padding: 24px 26px; position: relative; z-index: 1; backdrop-filter: blur(2px); }
+.ec-title { font-family: var(--serif); font-weight: 700; color: #fff; font-size: 1.35rem; margin: 0 0 4px; }
+.ec-sub { color: #c9d6e0; font-size: .92rem; margin: 0 0 16px; }
+.ec-list { list-style: none; counter-reset: e; padding: 0; margin: 0 0 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 18px; }
+.ec-list li { counter-increment: e; color: #fff; font-weight: 600; margin: 0; display: flex; align-items: center; gap: 10px; }
+.ec-list li::before { content: counter(e); flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--teal); color: var(--navy); font-weight: 800; font-size: .8rem; display: grid; place-items: center; }
+.ec-list li:nth-child(even)::before { background: var(--orange); color: #fff; }
+.ec-more { color: var(--teal) !important; font-weight: 700; text-decoration: none; }
+.ec-more::after { content: " \2192"; }
+@media (max-width: 420px) { .ec-list { grid-template-columns: 1fr; } }
+
+/* Long email addresses wrap instead of being cut off */
+.card a[href^="mailto:"], .site-footer a[href^="mailto:"] { overflow-wrap: anywhere; word-break: break-word; }
+/* Contact: booking card */
+.book-card { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.book-card h3 { margin-top: 0; }
+.book-card p { margin-bottom: 0; }
