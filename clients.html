@@ -83,24 +83,9 @@
 <section id="new-client"><div class="wrap narrow">
   <span class="eyebrow">New client information</span>
   <h2>Tell me about your company</h2>
-  <p>Fill this in before our first conversation and I will come prepared. When you press send, it opens a pre-filled email in your own email app. Nothing is stored on this website.</p>
-  <form class="intake" id="intake" data-to="nick@beckercoachingandconsulting.com">
-    <div><label for="f-name">Your name</label><input id="f-name" name="name" data-label="Name" required autocomplete="name"></div>
-    <div><label for="f-role">Your role</label><input id="f-role" name="role" data-label="Role" autocomplete="organization-title"></div>
-    <div><label for="f-company">Company</label><input id="f-company" name="company" data-label="Company" required autocomplete="organization"></div>
-    <div><label for="f-city">City</label><input id="f-city" name="city" data-label="City"></div>
-    <div><label for="f-phone">Phone</label><input id="f-phone" name="phone" data-label="Phone" type="tel" autocomplete="tel"></div>
-    <div><label for="f-email">Email</label><input id="f-email" name="email" data-label="Email" type="email" autocomplete="email"></div>
-    <div><label for="f-industry">Industry</label><input id="f-industry" name="industry" data-label="Industry"></div>
-    <div><label for="f-size">Number of employees</label><select id="f-size" name="size" data-label="Employees"><option value="">Select</option><option>1 to 5</option><option>6 to 20</option><option>21 to 50</option><option>51 to 150</option><option>More than 150</option></select></div>
-    <div><label for="f-rev">Annual revenue</label><select id="f-rev" name="revenue" data-label="Revenue"><option value="">Select</option><option>Under $1M</option><option>$1M to $5M</option><option>$5M to $10M</option><option>$10M to $25M</option><option>$25M to $50M</option><option>Over $50M</option><option>Prefer not to say</option></select></div>
-    <div><label for="f-team">Leadership team size</label><input id="f-team" name="team" data-label="Leadership team size"></div>
-    <div class="full"><label for="f-interest">I am interested in</label><select id="f-interest" name="interest" data-label="Interested in"><option value="">Select</option><option>Bloom Growth coaching (leadership team)</option><option>Bloom Foundations (solopreneur or small business)</option><option>Coach in Your Corner (individual coaching)</option><option>Fractional operations leadership</option><option>Project management</option><option>A workshop or talk</option><option>Not sure yet</option></select></div>
-    <div class="full"><label for="f-what">What is going on in the business right now?</label><textarea id="f-what" name="what" data-label="What is going on"></textarea></div>
-    <div class="full"><label for="f-system">Have you used a business operating system before (Bloom Growth, EOS, Scaling Up, other)?</label><input id="f-system" name="system" data-label="Prior operating system"></div>
-    <div class="full"><label for="f-heard">How did you hear about me?</label><input id="f-heard" name="heard" data-label="Heard about Nick from"></div>
-    <div class="full"><button class="btn" type="submit">Send to Nick</button> <span class="note" id="intake-msg" role="status"></span></div>
-  </form>
+  <p>Fill this in before our first conversation and I will come prepared. It is 10 short questions and takes about five minutes.</p>
+  <p><a class="btn" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=jBvnprkpIEO8mUFkX8ILI5GIP2NB84VAi32PzAAIpP5UQ1A0WU8zNTg0VDJMVENDNkIwTkc5TzdJOS4u" target="_blank" rel="noopener">Fill out the form</a></p>
+  <p class="note">The form opens in a new tab on Microsoft Forms. Your answers come only to me.</p>
 </div></section>
 
 <section class="band"><div class="wrap narrow">
@@ -179,19 +164,6 @@
   document.querySelectorAll('[data-date]').forEach(function(el){ if(el.getAttribute('data-date')>today) el.classList.add('hidden-future'); });
   document.querySelectorAll('[data-limit]').forEach(function(list){ var max=+list.getAttribute('data-limit'),c=0;
     list.querySelectorAll('[data-date]').forEach(function(el){ if(!el.classList.contains('hidden-future')){ c++; if(c>max) el.classList.add('hidden-future'); } }); });
-})();
-</script>
-<script>
-(function(){
-  var f=document.getElementById('intake'); if(!f) return;
-  f.addEventListener('submit',function(e){
-    e.preventDefault();
-    var to=f.getAttribute('data-to'), lines=[];
-    f.querySelectorAll('input,select,textarea').forEach(function(el){ if(el.value) lines.push(el.getAttribute('data-label')+': '+el.value); });
-    var body=lines.join('\n');
-    if(!to){ document.getElementById('intake-msg').textContent='Email is not set up on this page yet. Please call or text instead, or copy your answers into a message on LinkedIn.'; return; }
-    window.location.href='mailto:'+to+'?subject='+encodeURIComponent('New client information: '+(f.company.value||f.name.value))+'&body='+encodeURIComponent(body);
-  });
 })();
 </script>
 
