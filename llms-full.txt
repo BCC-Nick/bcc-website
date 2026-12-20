@@ -129,7 +129,7 @@ Client information
 
 Whether you are thinking about coaching or already a client, this page covers how it works, what I ask of you, and where to find what you need.
 
-New client information formBloom Growth login
+Contact formBloom Growth login
 
 Getting started
 
@@ -175,7 +175,7 @@ Read the blog
 - Strict confidentiality
 - A plan for when you no longer need me
 
-New client information
+Contact form
 
 ## Tell me about your company
 
@@ -487,8 +487,8 @@ Nick Becker on LinkedIn
 Send a message with your mailing address if you would like a copy of Flourish.
 
 ### Tell me about your company
-Fill out the short new client form so I come to our first conversation prepared.
-New client form
+Fill out the short contact form so I come to our first conversation prepared.
+Contact form
 
 ### Location
 Becker Coaching and Consulting
@@ -1173,7 +1173,7 @@ Last updated December 20, 2026
 
 ## What you share with me
 
-- The client information form. Your name, company, and email, plus anything else you choose to add, such as your role, phone, company size, revenue range, and what is going on in the business. Only name, company, and email are required.
+- The contact form. Your name, company, and email, plus anything else you choose to add, such as your role, phone, company size, revenue range, and what is going on in the business. Only name, company, and email are required.
 
 - Online booking. Your name, your email, the time you pick, and any notes you add.
 
@@ -1195,7 +1195,7 @@ Filling out the form or booking a call does not add you to a mailing list.
 
 ## Who else can see it
 
-I run my business on a few outside services, and they store or process information for me. Microsoft 365 handles my email, calendar, booking page, and client form. I also use AI tools to help with things like scheduling, email, and notes. Each company handles information under its own terms.
+I run my business on a few outside services, and they store or process information for me. Microsoft 365 handles my email, calendar, booking page, and contact form. I also use AI tools to help with things like scheduling, email, and notes. Each company handles information under its own terms.
 
 Clients who use the Bloom Growth platform also have an account with Bloom Growth, which has its own privacy policy.
 
