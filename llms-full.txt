@@ -183,7 +183,7 @@ Fill this in before our first conversation and I will come prepared. It is 10 sh
 
 Fill out the form
 
-The form opens in a new tab on Microsoft Forms. Your answers come only to me.
+The form opens in a new tab on Microsoft Forms. Your answers come only to me. How I handle your information
 
 Common questions
 
@@ -1156,6 +1156,65 @@ Start with a conversation
 Let's spend 25 minutes on what is getting in the way. No pitch. If it makes sense to keep talking, we will. Either way, I will send you a free copy of Flourish.
 
 Book a 25-minute introHow working together worksWhat clients say
+
+
+---
+
+# Privacy
+URL: https://www.beckercoachingandconsulting.com/privacy.html
+
+Privacy
+
+# How I handle your information
+
+I only ask for what I need to prepare for our conversation and do the work. I do not sell or rent your information.
+
+Last updated December 20, 2026
+
+## What you share with me
+
+- The client information form. Your name, company, and email, plus anything else you choose to add, such as your role, phone, company size, revenue range, and what is going on in the business. Only name, company, and email are required.
+
+- Online booking. Your name, your email, the time you pick, and any notes you add.
+
+- Email, phone, and messages. Whatever you send me. If I am mailing you a book, that includes a mailing address.
+
+## What this website collects
+
+This website does not set cookies, show ads, or use visitor tracking. Like most websites, it relies on a few outside companies to work. GitHub hosts the pages and Google supplies the fonts, so both receive basic technical details when a page loads, such as your IP address and browser type.
+
+## How I use it
+
+- To reply to you, schedule time, and come prepared
+
+- To put together a proposal and do the work if we decide to work together
+
+- To keep business records, such as agreements and invoices
+
+Filling out the form or booking a call does not add you to a mailing list.
+
+## Who else can see it
+
+I run my business on a few outside services, and they store or process information for me. Microsoft 365 handles my email, calendar, booking page, and client form. I also use AI tools to help with things like scheduling, email, and notes. Each company handles information under its own terms.
+
+Clients who use the Bloom Growth platform also have an account with Bloom Growth, which has its own privacy policy.
+
+Beyond that, I share your information only if you ask me to or if the law requires it.
+
+## How long I keep it
+
+I keep it as long as I need it for our work together or for business records. If we do not end up working together, you can ask me to delete it at any time.
+
+## Your choices
+
+You can ask what I have about you, ask me to correct it, or ask me to delete it. Some records, such as invoices, I may need to keep. You can also skip the form and just call.
+
+## Questions
+
+nick@beckercoachingandconsulting.com
+309-807-5414
+
+If this page changes, I will update the date at the top. Links to other websites, such as LinkedIn, lead to sites with their own privacy policies.
 
 
 ---
