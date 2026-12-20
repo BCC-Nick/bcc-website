@@ -9,7 +9,7 @@
   --teal: #00E1D8;
   --teal-ink: #007f7a;      /* teal dark enough for text on white */
   --orange: #FF7817;
-  --orange-ink: #c4560a;    /* orange dark enough for text on white */
+  --orange-ink: #b34d06;    /* orange dark enough for text on white and mist (4.8:1+) */
   --paper: #ffffff;
   --mist: #f3f6f8;
   --line: #dde4ea;
@@ -71,7 +71,7 @@ li { margin-bottom: .35em; }
 }
 
 /* Buttons */
-.btn { display: inline-block; background: var(--orange); color: #fff !important; text-decoration: none; font-weight: 700;
+.btn { display: inline-block; background: var(--orange); color: var(--navy-ink) !important; text-decoration: none; font-weight: 700;
        padding: 12px 22px; border-radius: 999px; border: 2px solid var(--orange); line-height: 1.2; }
 .btn:hover { background: #e9650a; border-color: #e9650a; }
 .btn.ghost { background: transparent; color: var(--navy) !important; border-color: var(--navy); }
@@ -217,7 +217,7 @@ textarea { min-height: 120px; }
 .site-footer .cols { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 28px; }
 @media (max-width: 860px) { .site-footer .cols { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 520px) { .site-footer .cols { grid-template-columns: 1fr; } }
-.site-footer h4 { color: #fff; font-family: var(--sans); font-stretch: 75%; text-transform: uppercase; letter-spacing: .1em; font-size: .85rem; }
+.site-footer h4, .site-footer h2.foot-h { color: #fff; font-family: var(--sans); font-stretch: 75%; text-transform: uppercase; letter-spacing: .1em; font-size: .85rem; }
 .site-footer ul { list-style: none; padding: 0; }
 .site-footer img { width: 210px; margin-bottom: 14px; }
 .site-footer .legal { border-top: 1px solid #2a4357; margin-top: 32px; padding-top: 18px; font-size: .82rem; color: #8ea2b2; }
@@ -371,7 +371,7 @@ textarea { min-height: 120px; }
 @media (max-width: 420px) { .ec-list { grid-template-columns: 1fr; } }
 
 /* Long email addresses wrap instead of being cut off */
-.card a[href^="mailto:"], .site-footer a[href^="mailto:"] { overflow-wrap: anywhere; word-break: break-word; }
+.card a[href^="mailto:"], .site-footer a[href^="mailto:"] { white-space: nowrap; font-size: clamp(.74rem, 3.4vw, 1rem); }
 /* Contact: booking card */
 .book-card { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
 .book-card h3 { margin-top: 0; }
@@ -380,6 +380,38 @@ textarea { min-height: 120px; }
 /* Announcement strip under the menu (set @ANNOUNCE in build.pl) */
 .announce { background: #0B1A26; color: #fff; font-size: .92rem; border-bottom: 3px solid #00E1D8; }
 .announce .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 12px; padding-top: 9px; padding-bottom: 9px; text-align: center; }
-.announce-badge { background: #FF7817; color: #fff; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; font-size: .74rem; padding: 3px 9px; border-radius: 4px; }
+.announce-badge { background: #FF7817; color: #0d1d29; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; font-size: .74rem; padding: 3px 9px; border-radius: 4px; }
 .announce a { color: #00E1D8; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
 .announce a:hover, .announce a:focus { color: #fff; }
+
+/* Fix bundle, 17 Dec 2026 */
+article.post a, .prose a { overflow-wrap: anywhere; }                 /* long links wrap instead of scrolling sideways */
+.site-footer p a { text-decoration: underline; text-underline-offset: 3px; }   /* links in text need more than color */
+.site-footer h2.foot-h { margin: 0 0 .8em; line-height: 1.3; }
+input, select, textarea, fieldset, label { scroll-margin-top: 120px; }  /* keep flagged fields clear of the sticky header */
+.announce-short { display: none; }
+@media (max-width: 600px) {
+  .announce { font-size: .86rem; }
+  .announce .wrap { flex-wrap: nowrap; gap: 8px; padding-top: 7px; padding-bottom: 7px; }
+  .announce-long { display: none; }
+  .announce-short { display: inline; white-space: nowrap; }
+}
+
+/* Decision 1, 17 Dec 2026: booking always within reach */
+.book-bar { display: none; }
+@media (max-width: 760px) {
+  .book-bar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; align-items: center; justify-content: space-between; gap: 10px;
+    background: var(--navy); color: #e8eef3; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); box-shadow: 0 -6px 20px rgba(13,29,41,.25);
+    transform: translateY(110%); transition: transform .25s ease; font-size: .9rem; }
+  .book-bar.show { transform: none; }
+  .book-bar .btn { padding: 10px 16px; font-size: .95rem; white-space: nowrap; }
+  .book-bar span { white-space: nowrap; font-size: .82rem; }
+  body.bar-on { padding-bottom: 72px; }
+}
+@media (max-width: 359px) { .book-bar span { display: none; } .book-bar { justify-content: center; } }
+@media (max-width: 760px) and (prefers-reduced-motion: reduce) { .book-bar { transition: none; } }
+.mini-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: 28px 0 0; }
+.mini-cta span { color: var(--muted); }
+
+/* Decision 3, 17 Dec 2026: free book line under the hero buttons */
+.hero-note { margin: 14px 0 0; font-size: .92rem; opacity: .85; }
